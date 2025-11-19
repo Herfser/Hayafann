@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CCC7C7">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Avatar + simple camera button -->
+        <FrameLayout
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/imgAvatar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/background_circular"
+                android:scaleType="centerCrop"
+                android:src="@drawable/profilepic_icon"
+                android:clipToOutline="true"/>
+
+            <ImageView
+                android:id="@+id/btnPickPhoto"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="bottom|end"
+                android:layout_margin="6dp"
+                android:padding="8dp"
+                app:srcCompat="@drawable/camera_icon"
+                android:clickable="true"
+                android:focusable="true"
+                app:tint="@android:color/black"
+                android:background="@drawable/background_circular"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Profile"
+            android:textColor="#111820"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/libre_baskerville_bold"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/edtUsername"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Username"
+            android:background="@drawable/edit_text_border"
+            android:padding="12dp"
+            android:textColor="#111820"
+            android:fontFamily="@font/libre_baskerville_bold"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/edit_text_border"
+            android:padding="12dp"
+            android:textColor="#111820"
+            android:fontFamily="@font/libre_baskerville_bold"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/edtPassword"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:background="@drawable/edit_text_border"
+            android:padding="12dp"
+            android:textColor="#111820"
+            android:fontFamily="@font/libre_baskerville_bold"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/edtConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="@string/confirm_password"
+            android:inputType="textPassword"
+            android:background="@drawable/edit_text_border"
+            android:padding="12dp"
+            android:textColor="#111820"
+            android:fontFamily="@font/libre_baskerville_bold"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="160dp"
+            android:layout_height="56dp"
+            android:text="@string/save"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:fontFamily="@font/libre_baskerville_bold"
+            android:background="@drawable/purple_rounded_button"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

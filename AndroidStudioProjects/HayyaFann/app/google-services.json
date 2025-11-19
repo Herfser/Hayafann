@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "651180590620",
+    "project_id": "hayyafann-main",
+    "storage_bucket": "hayyafann-main.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651180590620:android:9fb6bf224047254fe801d9",
+        "android_client_info": {
+          "package_name": "com.company.hayyafann"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBry-5lu5Bvinu43P9bsMpZrqmYXMGblhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

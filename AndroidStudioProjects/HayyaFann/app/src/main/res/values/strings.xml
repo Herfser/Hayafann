@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">HayyaFann</string>
+    <string name="please_enter_your_details">Please enter your details</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="logo">Logo</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="log_in">Log In</string>
+    <string name="don_t_have_an_account_sign_up">Don’t have an account? Sign Up</string>
+    <string name="let_s_get_started">Let’s get Started!</string>
+    <string name="email_address">Email Address</string>
+    <string name="you_have_an_account_log_in">You have an account? Log In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="hayyafann_gallery">HayyaFann Gallery!</string>
+    <string name="welcome_to">WELCOME TO</string>
+    <string name="logout" />
+    <string name="hello_alvin">Hello, Alvin!</string>
+    <string name="buyer">Buyer</string>
+    <string name="edit">Edit</string>
+    <string name="my_orders">My Orders</string>
+    <string name="enter_3d_gallery">Enter 3D Gallery</string>
+    <string name="step_into_immersive_art">Step into immersive art</string>
+    <string name="todo">TODO</string>
+    <string name="edit_profile" />
+    <string name="save">Save</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string-array name="role_options">
+       <item>-Select Role-</item>
+        <item>Artist</item>
+        <item>Buyer</item>
+        <item>Admin</item>
+    </string-array>
+    <string name="admin">Admin</string>
+    <string name="artist">Artist</string>
+    <string name="no_orders_yet">No orders yet</string>
+    <string name="no_art_pieces_available">No art pieces available</string>
+    <string name="processing_payment">Processing payment…</string>
+    <string name="payment_successful">Payment successful! Order placed.</string>
+    <string name="failed_to_process_payment">Failed to process payment</string>
+    <string name="mpesa_prompt_sent">STK push sent. Approve the request on your M-Pesa phone.</string>
+    <string name="invalid_phone_number">Enter a valid Safaricom phone number (e.g., 254712345678).</string>
+    <string name="missing_mpesa_config">M-Pesa credentials are missing. Update local.properties with the sandbox keys.</string>
+    <string name="contact_artist">Contact Artist</string>
+    <string name="email_artist">Email Artist</string>
+    <string name="chat_with_artist">Chat with Artist</string>
+    <string name="purchase">Purchase</string>
+    <string name="enter_phone_number">Enter phone number (e.g., 254712345678)</string>
+    <string name="purchase_dialog_message">Price: KES %1$s\n\nYou will receive an STK prompt on your phone to confirm the payment.</string>
+    <string name="pay">Pay</string>
+    <string name="cancel">Cancel</string>
+    <string name="my_gallery">My Gallery</string>
+    <string name="view_sales">View Sales</string>
+    <string name="upload_art">Upload Art</string>
+    <string name="pick_image">Pick Image</string>
+    <string name="update_art">Update Art</string>
+    <string name="art_uploaded_successfully">Art uploaded successfully</string>
+    <string name="art_updated_successfully">Art updated successfully</string>
+    <string name="failed_to_upload_art">Failed to upload art</string>
+    <string name="please_fill_all_fields">Please fill all fields and select an image</string>
+    <string name="enter_valid_price">Please enter a valid price</string>
+    <string name="manage_users">Manage Users</string>
+    <string name="manage_art">Manage Art</string>
+    <string name="view_reports">View Reports</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="type_a_message">Type a message…</string>
+    <string name="send">Send</string>
+    <string name="chat_with">Chat with %1$s</string>
+    <string name="failed_to_load_profile">Failed to load profile</string>
+    <string name="profile_updated_successfully">Profile updated successfully</string>
+    <string name="failed_to_update_profile">Failed to update profile</string>
+    <string name="failed_to_upload_image">Failed to upload image</string>
+    <string name="name_and_email_required">Name and email are required</string>
+    <string name="passwords_do_not_match">Passwords do not match</string>
+    <string name="failed_to_load_user_data">Failed to load user data</string>
+    <string name="user_profile_not_found">User profile not found</string>
+    <string name="failed_to_load_user_profile">Failed to load user profile</string>
+    <string name="login_failed">Login failed</string>
+    <string name="sign_up_failed">Sign up failed</string>
+    <string name="failed_to_create_profile">Failed to create profile: %1$s</string>
+    <string name="please_select_valid_role">Please select a valid role</string>
+    <string name="enter_valid_email">Enter a valid email address</string>
+    <string name="all_fields_required">All fields are required</string>
+</resources>

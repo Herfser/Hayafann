@@ -1,0 +1,44 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+[Aa]ssets/**/StreamingAssets/aa.meta
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Visual Studio / Rider
+*.user
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.vcxproj*
+*.unityproj
+.vs/
+
+# Android Studio / Gradle artifacts
+.gradle/
+*.iml
+**/.idea/
+**/build/
+**/captures/
+AndroidStudioProjects/**/.gradle/
+AndroidStudioProjects/**/.idea/
+AndroidStudioProjects/**/build/
+AndroidStudioProjects/**/captures/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local settings and secrets
+local.properties
+AndroidStudioProjects/**/local.properties
+
